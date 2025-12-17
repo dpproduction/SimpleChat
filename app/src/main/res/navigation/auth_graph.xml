@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_graph"
+    app:startDestination="@id/fragment_sign_in"
+    >
+
+    <fragment
+        android:id="@+id/fragment_sign_in"
+        android:name="com.dpgroup.simplechat.presentation.signin.SignInFragment"
+        android:label="fragment_sign_in"
+        >
+
+        <action
+            android:id="@+id/action_signIn_to_verification"
+            app:destination="@id/fragment_verification"
+            />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragment_verification"
+        android:name="com.dpgroup.simplechat.presentation.verification.VerificationFragment"
+        android:label="fragment_verification"
+        >
+        <argument
+            android:name="phoneNumber"
+            app:argType="string"
+            />
+        <action
+            android:id="@+id/action_verification_to_registration"
+            app:destination="@id/fragment_registration"
+            />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragment_registration"
+        android:name="com.dpgroup.simplechat.presentation.registration.RegistrationFragment"
+        android:label="fragment_registration"
+        >
+        <argument
+            android:name="phoneNumber"
+            app:argType="string"
+            />
+    </fragment>
+
+</navigation>

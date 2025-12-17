@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">SimpleChat</string>
+    <string name="exit_confirmation">Press again to exit</string>
+    <string name="error_validation">Validation error</string>
+    <string name="error_network_general">Check your network connection</string>
+    <string name="error_auth">Authorization error</string>
+    <string name="error_field_empty">Should not be empty</string>
+    <string name="error_auth_required">Authorization required</string>
+
+    <string name="auth_enter_phone_number">Enter your phone number</string>
+    <string name="auth_enter_verification_code">Enter verification code</string>
+    <string name="auth_phone">phone</string>
+    <string name="auth_continue">Continue</string>
+    <string name="auth_wrong_number_format">Wrong number format</string>
+    <string name="auth_error_register_number">Unable to auth this phone number</string>
+    <string name="auth_confirm">Confirm</string>
+    <string name="auth_change_number">Change number?</string>
+    <string name="auth_sign_up">Sign up</string>
+    <string name="auth_hint_phone">Phone number</string>
+    <string name="auth_hint_name">Name</string>
+    <string name="auth_hint_username">Username</string>
+
+    <string name="chat_list_title">Chats</string>
+    <string name="chat_send_message">Send</string>
+    <string name="chat_hint_write_text">Write text</string>
+    <string name="chat_no_last_message">No messages</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_field_phone">Phone number</string>
+    <string name="profile_field_name">Name</string>
+    <string name="profile_field_city">City</string>
+    <string name="profile_field_birthday">Birthday</string>
+    <string name="profile_field_vk">VK profile</string>
+    <string name="profile_field_inst">Instagram profile</string>
+    <string name="profile_field_status">Status</string>
+    <string name="profile_hint_set_field">Click to update</string>
+    <string name="profile_logout">Logout</string>
+</resources>

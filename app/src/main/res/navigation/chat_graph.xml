@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/chat_graph"
+    app:startDestination="@id/fragment_chat_list"
+    >
+
+    <fragment
+        android:id="@+id/fragment_chat_list"
+        android:name="com.dpgroup.simplechat.presentation.chat_list.ChatListFragment"
+        android:label="fragment_chat_list"
+        >
+        <action
+            android:id="@+id/action_chat_list_to_chat_fragment"
+            app:destination="@id/fragment_chat"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"
+            />
+
+        <action
+            android:id="@+id/action_chat_list_to_profile_fragment"
+            app:destination="@id/fragment_profile"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"
+            />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragment_chat"
+        android:name="com.dpgroup.simplechat.presentation.chat.ChatFragment"
+        android:label="fragment_chat"
+        >
+        <argument
+            android:name="chat"
+            app:argType="com.dpgroup.simplechat.domain.model.Chat"
+            />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragment_profile"
+        android:name="com.dpgroup.simplechat.presentation.profile.ProfileFragment"
+        android:label="fragment_profile"
+        >
+
+    </fragment>
+
+</navigation>

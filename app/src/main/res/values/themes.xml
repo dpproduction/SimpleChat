@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SimpleChat" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:colorBackground">@android:color/white</item>
+
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+
+        <item name="android:windowTranslucentStatus">false</item>
+
+        <item name="android:buttonStyle">@style/Widget.SimpleChat.Button</item>
+
+    </style>
+
+</resources>

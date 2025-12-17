@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="ProfileFieldView">
+        <attr name="fieldTitle" format="string"/>
+        <attr name="field" format="enum">
+            <enum name="phone" value="0"/>
+            <enum name="name" value="1"/>
+            <enum name="birthday" value="2"/>
+            <enum name="city" value="3"/>
+            <enum name="vk" value="4"/>
+            <enum name="instagram" value="5"/>
+            <enum name="status" value="6"/>
+        </attr>
+    </declare-styleable>
+</resources>

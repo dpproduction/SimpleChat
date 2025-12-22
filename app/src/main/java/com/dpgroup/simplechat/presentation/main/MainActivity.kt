@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.LifecycleOwner
+import androidx.navigation.NavOptions
 import androidx.navigation.fragment.NavHostFragment
 import com.dpgroup.simplechat.R
 import com.dpgroup.simplechat.presentation.base.FlowSubscriber
@@ -53,9 +54,12 @@ class MainActivity : AppCompatActivity(), FlowSubscriber {
     private fun logout() {
         val navHostFragment = supportFragmentManager.findFragmentById(R.id.nav_host) as NavHostFragment
         val navController = navHostFragment.navController
-        val navGraph = navController.navInflater.inflate(R.navigation.root_graph)
-        navGraph.setStartDestination(R.id.auth_graph)
-        navController.graph = navGraph
-        navController.popBackStack()
+        navController.navigate(
+            R.id.auth_graph,
+            null,
+            NavOptions.Builder()
+                .setPopUpTo(R.id.root_graph, inclusive = true)
+                .build()
+        )
     }
 }

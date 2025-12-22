@@ -18,6 +18,8 @@ interface IUserLocalRepository {
 
     suspend fun insertUser(user: User)
 
+    suspend fun updateUser(user: User)
+
     suspend fun clearUser()
 
     suspend fun onUnauthorized()

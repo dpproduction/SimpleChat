@@ -5,6 +5,7 @@ import android.view.View
 import androidx.core.view.isVisible
 import androidx.core.widget.doOnTextChanged
 import androidx.fragment.app.viewModels
+import androidx.navigation.NavOptions
 import androidx.navigation.fragment.findNavController
 import com.dpgroup.simplechat.R
 import com.dpgroup.simplechat.databinding.FragmentRegistrationBinding
@@ -78,9 +79,12 @@ class RegistrationFragment : BaseFragment(R.layout.fragment_registration) {
     }
 
     private fun showChatList() {
-        val navController = findNavController()
-        val newGraph = navController.navInflater.inflate(R.navigation.root_graph)
-        newGraph.setStartDestination(R.id.chat_graph)
-        navController.graph = newGraph
+        findNavController().navigate(
+            R.id.chat_graph,
+            null,
+            NavOptions.Builder()
+                .setPopUpTo(R.id.root_graph, inclusive = true)
+                .build()
+        )
     }
 }

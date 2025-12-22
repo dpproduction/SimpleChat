@@ -116,9 +116,12 @@ class VerificationFragment : BaseFragment(R.layout.fragment_verification) {
     }
 
     private fun showChatListScreen() {
-        val navController = findNavController()
-        val newGraph = navController.navInflater.inflate(R.navigation.root_graph)
-        newGraph.setStartDestination(R.id.chat_graph)
-        navController.graph = newGraph
+        findNavController().navigate(
+            R.id.chat_graph,
+            null,
+            NavOptions.Builder()
+                .setPopUpTo(R.id.root_graph, inclusive = true)
+                .build()
+        )
     }
 }

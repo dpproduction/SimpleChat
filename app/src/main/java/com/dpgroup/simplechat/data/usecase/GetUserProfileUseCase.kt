@@ -32,7 +32,7 @@ class GetUserProfileUseCase @Inject constructor(
     private suspend fun refreshUser() {
         try {
             val profileApiModel = userApiRepository.getUser()
-            userRepository.insertUser(profileApiModel.toLocalUser(baseUrlProvider.getBaseUrl()))
+            userRepository.updateUser(profileApiModel.toLocalUser(baseUrlProvider.getBaseUrl()))
         } catch (_: Exception) { }
     }
 }

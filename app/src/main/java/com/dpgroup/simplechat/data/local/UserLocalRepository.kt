@@ -49,6 +49,10 @@ class UserLocalRepository @Inject constructor(
         userDao.insertUser(user)
     }
 
+    override suspend fun updateUser(user: User) {
+        userDao.updateUser(user)
+    }
+
     override suspend fun clearUser() {
         this.userId = null
         sharedPreferences.edit(commit = true) { putLong(USER_ID, -1L) }

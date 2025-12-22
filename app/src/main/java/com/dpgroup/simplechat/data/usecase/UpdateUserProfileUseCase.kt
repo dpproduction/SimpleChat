@@ -12,7 +12,7 @@ class UpdateUserProfileUseCase @Inject constructor(
     private val userApiRepository: IUserApiRepository,
 ) : IUpdateUserProfileUseCase {
     override suspend fun invoke(user: User) {
-        userLocalRepository.insertUser(user)
+        userLocalRepository.updateUser(user)
         try {
             userApiRepository.updateUser(user)
         } catch (e: ApiException) {
